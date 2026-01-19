@@ -1,0 +1,11 @@
+langgraph
+langchain-openai
+python-dotenv
+langchain-core
+langserve
+fastapi
+uvicorn
+langchainhub
+sse-starlette
+langchain
+
